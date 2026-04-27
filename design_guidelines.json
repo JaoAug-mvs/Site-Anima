@@ -1,0 +1,104 @@
+{
+  "theme": "Dark",
+  "archetype": "7 (Electric & Neon / Futuristic Tech)",
+  "typography": {
+    "heading_font": "Unbounded, sans-serif",
+    "body_font": "Outfit, sans-serif",
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-black",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl font-semibold",
+      "body": "text-base text-gray-300 leading-relaxed",
+      "small": "text-sm text-gray-400 uppercase tracking-[0.2em]"
+    }
+  },
+  "colors": {
+    "background": "#0A0A0A",
+    "surface": "#121212",
+    "primary": "#FF6B00",
+    "secondary": "#00FF66",
+    "accent_gradient": "bg-gradient-to-r from-[#FF6B00] to-[#00FF66]",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A3A3A3",
+    "border": "rgba(255, 255, 255, 0.1)"
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "p-6, p-8, p-12, gap-8",
+    "section_padding": "py-24 sm:py-32",
+    "bento_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "border_radius": "rounded-2xl"
+  },
+  "surface_strategies": {
+    "navigation": "Crystal Glass: bg-black/60, backdrop-blur-xl, border-b border-white/10, sticky top-0 z-50",
+    "cards": "Grid Borders & Neon Accents: bg-[#121212], border border-white/10, hover:border-[#FF6B00]/50 hover:shadow-[0_0_20px_rgba(255,107,0,0.15)] transition-all duration-300",
+    "buttons": "Primary CTA uses accent_gradient with black text, hover opacity/glow. Secondary uses transparent bg, 1px border, white text."
+  },
+  "motion_and_interactions": {
+    "hover": "Hover states must have higher contrast, subtle lift (-translate-y-1)",
+    "scroll": "Smooth scrolling via framer-motion, staggered fade-up for grid items",
+    "background": "Slow parallax or subtle pulsating glows behind sections using absolute positioned blurs (e.g. bg-orange-500/10 blur-[100px])"
+  },
+  "components": {
+    "navigation": "Logo + 3-5 links + Primary CTA. Mobile hamburger menu. Glassmorphism.",
+    "hero": "H1 + subtitle + primary CTA. Background: Full-width abstract 3D image with bg-black/60 overlay for text contrast.",
+    "about": "Asymmetric layout, text on one side, office/tech image on other side.",
+    "services": "Bento Grid (Mode A) - 5 items. Mix col-spans. Lucide icons (orange/green).",
+    "differentials": "Minimalist grid, high-contrast typography, icon + short text.",
+    "reviews": "Card layout, star ratings, avatar + name + tech testimonial.",
+    "contact": "Form with Shadcn/UI custom-styled inputs (bg-[#121212], border-white/10). Click-to-call, WhatsApp, Instagram buttons.",
+    "footer": "Generous py-20 padding, large text for 'Let's Talk', standard social/copyright links."
+  },
+  "media_urls": {
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/3c26e507-38ce-4d09-be4d-b859e821e069/images/e86088690f425bc10b2461135040103e8d76a5de1c8c216c191e7c47b81e39de.png",
+      "description": "3D abstract tech background for Hero section",
+      "placement": "Hero Section Background (requires heavy overlay for text readability)"
+    },
+    "services_vr_ar": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/3c26e507-38ce-4d09-be4d-b859e821e069/images/5317d96ddab838860d5bde86b80d7240b1df1803cbd17b9fd416502be2902863.png",
+      "description": "Abstract glowing 3D wireframe",
+      "placement": "Services Section - Virtual Reality (VR) and Augmented Reality (AR) card visual"
+    },
+    "services_interactive": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/3c26e507-38ce-4d09-be4d-b859e821e069/images/8c985d99a9fb0a23aa9f60607aa2fb8bfb3d9acca2f89b2645ff639bfdaf510e.png",
+      "description": "Macro shot of glowing computer processor",
+      "placement": "Services Section - Real-Time 3D / Game Development card visual"
+    },
+    "about_image": {
+      "url": "https://images.unsplash.com/photo-1712111878737-c1d644970d1a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjB0ZWNobm9sb2d5JTIwZGFyayUyMGFlc3RoZXRpY3xlbnwwfHx8fDE3NzczMDgyMDB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Modern dark office aesthetic",
+      "placement": "About Section Image"
+    },
+    "testimonials": [
+      {
+        "url": "https://images.unsplash.com/photo-1772987273687-4866382c146f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBjb3Jwb3JhdGUlMjBwb3J0cmFpdCUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3NzMwODIwMHww&ixlib=rb-4.1.0&q=85",
+        "description": "Testimonial Avatar 1",
+        "placement": "Reviews Section Avatar"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767175620484-1ed37931a0d1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBjb3Jwb3JhdGUlMjBwb3J0cmFpdCUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3NzMwODIwMHww&ixlib=rb-4.1.0&q=85",
+        "description": "Testimonial Avatar 2",
+        "placement": "Reviews Section Avatar"
+      },
+      {
+        "url": "https://images.pexels.com/photos/10657877/pexels-photo-10657877.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Testimonial Avatar 3",
+        "placement": "Reviews Section Avatar"
+      }
+    ]
+  },
+  "testing_attributes": {
+    "rule": "All interactive and key informational elements MUST include a data-testid attribute.",
+    "format": "kebab-case, role-based",
+    "examples": ["data-testid='hero-cta-button'", "data-testid='contact-form-submit'"]
+  },
+  "instructions_to_main_agent": [
+    "Build a custom HTML/Tailwind layout. DO NOT use Shadcn section/card wrapper components for layout, only use Shadcn for the Contact Form inputs.",
+    "Use framer-motion for staggering bento grid items in Services.",
+    "Ensure 'Unbounded' is used for Headings and 'Outfit' for Body text. Import them properly in the CSS or root layout.",
+    "The hero section MUST use the provided hero_background URL with a heavy bg-black/60 overlay so text is highly readable.",
+    "Integrate lucide-react for all icons. Do not use generic SVGs if lucide covers it.",
+    "Create a fully responsive design, switching to grid-cols-1 on mobile for all bento grids.",
+    "The Contact form must hook up to MongoDB logic as requested in the original problem statement."
+  ]
+}
